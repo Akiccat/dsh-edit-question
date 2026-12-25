@@ -1,6 +1,6 @@
 {
   "name": "dsh-edit-question",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "编辑已发送的提问并重新发送：图片一并重发，从该提问重新开始，丢弃其后的全部对话记录。",
   "keywords": [
     "dsh",
@@ -36,7 +36,8 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.5"
   },
   "meta": {
     "title": "编辑提问并重发",
@@ -58,9 +59,9 @@
     "manifestVersion": 1
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-client-store": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
-    "react": ">=18",
-    "react-dom": ">=18"
+    "@deepseek-ai/dsh-client-store": "^0.3.0-rc.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-client-store": {
